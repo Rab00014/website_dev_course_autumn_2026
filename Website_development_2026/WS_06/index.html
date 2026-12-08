@@ -1,11 +1,358 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bootstrap demo</title>
-  </head>
-  <body>
-    <h1>Hello, world!</h1>
-  </body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raimond's Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+   html {
+  scroll-behavior: smooth;
+}
+   h1 {
+  color: green;
+  font-size: 2em;
+  border-radius: 4px;
+  cursor: pointer;
+}
+p {
+  color: blue;
+}
+body {
+  background-color: lightgray;
+  overflow-x: clip;
+}
+.content-box {
+  padding: 20px;
+  margin: 10px;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+th {
+  background-color: #f2f2f2;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+label {
+  font-weight: bold;
+}
+input[type="text"], input[type="email"] {
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+input[type="submit"] {
+  background-color: #4CAF50;
+  border-radius: 4px;
+  cursor: pointer;
+}
+input[type="submit"]:hover {
+  background-color: #45a049;
+}
+
+.transition-button {
+  background-color: lightblue;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.transition-button:hover {
+  background-color: lightcoral;
+}
+
+.animation-box {
+  width: 50px;
+  height: 50px;
+  background-color: lightgreen;
+  position: relative;
+  animation: move 2s infinite alternate;
+}
+
+@keyframes move {
+  from {
+    left: 0;
+  }
+  to {
+    left: 100px;
+  }
+}
+
+.pseudo-list li:nth-child(odd) {
+  background-color: lightgray;
+}
+
+.pseudo-list li:nth-child(even) {
+  background-color: white;
+}
+
+.filter-image {
+  max-width: 100%;
+  height: auto;
+  filter: grayscale(100%);
+  transition: filter 0.3s ease;
+}
+
+.filter-image:hover {
+  filter: grayscale(0%);
+}
+
+.quote {
+  position: relative;
+  padding-left: 20px;
+  font-style: italic;
+}
+
+.quote::before {
+  content: '“';
+  font-size: 40px;
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: lightgray;
+}
+
+.heading-red {
+  color: red;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 10px;
+}
+
+.grid-item {
+  background-color: lightgreen;
+  padding: 20px;
+  text-align: center;
+}
+
+.flex-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.box {
+  background-color: lightblue;
+  padding: 20px;
+  text-align: center;
+}
+
+.responsive-box {
+  padding: 20px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .responsive-box {
+    background-color: lightcoral;
+  }
+}
+
+@media (min-width: 601px) {
+  .responsive-box {
+    background-color: lightseagreen;
+  }
+}
+
+.responsive-container {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.column {
+  flex: 1;
+  padding: 10px;
+}
+
+@media (max-width: 600px) {
+  .column {
+    flex: 100%;
+  }
+}
+
+.media-query-box {
+  padding: 20px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .media-query-box {
+    background-color: lightcoral;
+  }
+}
+
+@media (min-width: 601px) {
+  .media-query-box {
+    background-color: lightblue;
+  }
+}
+</style>
+</head>
+<body id="top">
+  <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#top">Raimond</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="#top">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about-foods">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact-section">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container my-3">
+      <div class="row">
+        <div class="col-md-4 col-12 border p-2">Welcome to my portfolio page!</div>
+        <div class="col-md-4 col-12 border p-2">Studying web development at Laurea.</div>
+        <div class="col-md-4 col-12 border p-2">Check out my hobbies and projects below.</div>
+      </div>
+    </div>
+
+    <div class="px-2">
+      <a href="#top" class="btn btn-primary">Top</a>
+      <a href="#about-foods" class="btn btn-secondary">Foods & Hobbies</a>
+      <a href="#contact-section" class="btn btn-success">Get in Touch</a>
+
+      <div class="card my-3" style="width: 18rem;">
+        <img src="Random_pic.jpg" class="card-img-top" alt="Raimond">
+        <div class="card-body">
+          <h5 class="card-title">Raimond</h5>
+          <p class="card-text">Gym enthusiast, home cook, and fashion lover building responsive websites.</p>
+          <a href="#about-foods" class="btn btn-primary">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="alert alert-warning" role="alert">
+      Welcome! Use the top navigation bar to jump to any section on this page.
+    </div>
+
+    <h2 id="about-foods">My favourite foods</h2>
+    <ol>
+        <li>Fried rice</li>
+        <li>Pasta</li>
+        <li>Salads</li>
+    </ol>
+    
+    <h2>My hobbies</h2>
+    <ul>
+        <li>Gym nerd</li>
+        <li>Cooking</li>
+        <li>Fashion</li>
+    </ul>
+
+    <a href="https://www.laurea.fi">Visit Laurea</a>
+
+    <table>
+        <tr>
+            <th>Day</th>
+            <th>Activity</th>
+        </tr>
+        <tr>
+            <td>Monday</td>
+            <td>Strength Training & Meal Prep</td>
+        </tr>
+        <tr>
+            <td>Wednesday</td>
+            <td>Web Development Workshop</td>
+        </tr>
+    </table>
+
+    <form action="#contact-section">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email">
+        <input type="submit" value="Submit">
+    </form>
+
+    <h1 class="heading-red">My Skills & Highlights</h1>
+
+    <div class="content-box">
+        <h3>About My Work</h3>
+        <p>
+          I enjoy going to the gym and staying fit.<br>
+          I also pursue my passion for web development and creating responsive, user-friendly websites.
+        </p>
+    </div>
+
+    <button class="transition-button">Hover me for color transition</button>
+
+    <div class="animation-box"></div>
+
+    <ul class="pseudo-list">
+        <li>8 Years of Experience</li>
+        <li>Coaching & Mentoring</li>
+        <li>Fat Loss and Muscle Gain</li>
+        <li></li>
+    </ul>
+
+    <img id="logo-img" src="333.jpg" alt="The number 333 as a logo, presented on a plain background." class="filter-image">
+
+    <blockquote class="quote">
+        Consistency in the gym and in coding always pays off.
+    </blockquote>
+
+    <div class="grid-container">
+      <div class="grid-item">HTML</div>
+      <div class="grid-item">CSS</div>
+      <div class="grid-item">Bootstrap</div>
+      <div class="grid-item">Flexbox</div>
+      <div class="grid-item">Grid</div>
+      <div class="grid-item">Responsive</div>
+    </div>
+
+    <div class="flex-container">
+      <div class="box">Fitness</div>
+      <div class="box">Cooking</div>
+      <div class="box">Fashion</div>
+    </div>
+
+    <div class="responsive-box">Resize the browser window to test responsive colors</div>
+
+    <div class="responsive-container">
+      <div class="column">Left Column: Focused on clean front-end design.</div>
+      <div class="column">Right Column: Adapts automatically to mobile screens.</div>
+    </div>
+
+    <div class="media-query-box">Mobile vs. Desktop layout indicator</div>
+  </main>
+
+  <footer id="contact-section" class="p-3 mt-4 bg-light">
+    <h3>Contact</h3>
+    <p>Email: raimond.bavlov11@gmail.com | Location: Finland</p>
+    <p>Copyright 2026 Raimond</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById('logo-img').addEventListener('error', function handleImgError() {
+      this.onerror = null;
+      this.src = 'https://via.placeholder.com/150';
+    });
+  </script>
+</body>
 </html>
