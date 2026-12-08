@@ -5,72 +5,65 @@
     <title>My First HTML Page</title>
     <link rel="stylesheet" href="styles.css">
     <style>
-   /* Styles all h1 headings with green text, larger font, rounded corners, and a pointer cursor */
    h1 {
   color: green;
   font-size: 2em;
   border-radius: 4px;
   cursor: pointer;
 }
-/* Sets all paragraph text color to blue */
 p {
   color: blue;
 }
-/* Sets the entire page background to light gray */
 body {
   background-color: lightgray;
+  overflow-x: clip;
 }
-/* Styles container boxes with spacing, light background, and a thin border */
+.profile-img {
+  width: 300px !important;
+  max-width: 100% !important;
+  height: auto !important;
+  border-radius: 8px;
+}
 .content-box {
   padding: 20px;
   margin: 10px;
   background-color: #f0f0f0;
   border: 1px solid #ccc;
 }
-/* Makes tables span full width and merges adjacent cell borders */
 table {
   width: 100%;
   border-collapse: collapse;
 }
-/* Adds borders, padding, and left-aligned text to table headers and cells */
 th, td {
   border: 1px solid #ddd;
   padding: 8px;
   text-align: left;
 }
-/* Gives table header cells a slightly darker background */
 th {
   background-color: #f2f2f2;
 }
-/* Stacks form elements vertically with a 10px gap between them */
 form {
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
-/* Makes form labels bold */
 label {
   font-weight: bold;
 }
-/* Styles text and email input fields with padding, border, and rounded corners */
 input[type="text"], input[type="email"] {
   padding: 8px;
   border: 1px solid #ddd;
   border-radius: 4px;
 }
-/* Styles the submit button with a green background, rounded corners, and pointer cursor */
 input[type="submit"] {
   background-color: #4CAF50;
   border-radius: 4px;
   cursor: pointer;
 }
-/* Darkens the submit button slightly when hovered over */
 input[type="submit"]:hover {
   background-color: #45a049;
 }
 
-/* Task 1: CSS Transitions */
-/* Styles the button and sets a 0.3s smooth transition for background color changes */
 .transition-button {
   background-color: lightblue;
   padding: 10px 20px;
@@ -79,13 +72,10 @@ input[type="submit"]:hover {
   transition: background-color 0.3s ease;
 }
 
-/* Changes the button background to light coral when hovered over */
 .transition-button:hover {
   background-color: lightcoral;
 }
 
-/* Task 2: CSS Animations */
-/* Creates a 50x50px green square that runs the "move" animation infinitely back and forth */
 .animation-box {
   width: 50px;
   height: 50px;
@@ -94,7 +84,6 @@ input[type="submit"]:hover {
   animation: move 2s infinite alternate;
 }
 
-/* Defines the animation keyframes moving the element from 0px to 100px on the left */
 @keyframes move {
   from {
     left: 0;
@@ -104,38 +93,31 @@ input[type="submit"]:hover {
   }
 }
 
-/* Task 3: CSS Pseudo-classes */
-/* Targets odd-numbered list items (1st, 3rd, etc.) and sets a light gray background */
 .pseudo-list li:nth-child(odd) {
   background-color: lightgray;
 }
 
-/* Targets even-numbered list items (2nd, 4th, etc.) and sets a white background */
 .pseudo-list li:nth-child(even) {
   background-color: white;
 }
 
-/* Task 4: CSS Filters */
-/* Converts the image to 100% black-and-white and prepares a smooth 0.3s filter transition */
 .filter-image {
+  max-width: 100%;
+  height: auto;
   filter: grayscale(100%);
   transition: filter 0.3s ease;
 }
 
-/* Restores full color (0% grayscale) when hovering over the image */
 .filter-image:hover {
   filter: grayscale(0%);
 }
 
-/* Task 5: CSS Pseudo-elements */
-/* Positions the blockquote relatively so the decorative quote mark can align to it */
 .quote {
   position: relative;
   padding-left: 20px;
   font-style: italic;
 }
 
-/* Inserts a large decorative opening quote mark before the blockquote text */
 .quote::before {
   content: '“';
   font-size: 40px;
@@ -145,22 +127,16 @@ input[type="submit"]:hover {
   color: lightgray;
 }
 
-/* Custom class for red h1 headings */
-.red-heading {
+.heading-red {
   color: red;
 }
 </style>
 </head>
 <body>
-  <!-- Main page heading -->
   <h1>Welcome to Raimond's Page</h1>
-    <!-- Ensure Random_pic.jpg exists in the same directory as this HTML file -->
-    <!-- Intro paragraph -->
     <p>This is my page</p>
-    <!-- Displays a local image with fallback alt text -->
-    <img src="Random_pic.jpg" alt="A random picture related to Raimond's interests" onerror="this.onerror=null;this.src='https://via.placeholder.com/300x200?text=Image+Not+Found';">
+    <img src="Random_pic.jpg" alt="A random picture related to Raimond's interests" class="profile-img" id="profileImg">
     
-    <!-- Section heading and numbered (ordered) list of foods -->
     <h2>My favourite foods</h2>
     <ol>
         <li>Fried rice</li>
@@ -168,7 +144,6 @@ input[type="submit"]:hover {
         <li>Salads</li>
     </ol>
     
-    <!-- Section heading and bulleted (unordered) list of hobbies -->
     <h2>My hobbies</h2>
     <ul>
         <li>Gym nerd</li>
@@ -176,10 +151,8 @@ input[type="submit"]:hover {
         <li>Fashion</li>
     </ul>
 
-    <!-- Hyperlink pointing to Laurea's website -->
     <a href="https://www.laurea.fi">Visit Laurea</a>
 
-    <!-- Data table with 1 header row and 2 data rows -->
     <table>
         <tr>
             <th>Header 1</th>
@@ -195,8 +168,7 @@ input[type="submit"]:hover {
         </tr>
     </table>
 
-    <!-- User input form with text, email, and submit button -->
-    <form>
+    <form action="#">
         <label for="name">Name:</label>
         <input type="text" id="name" name="name">
         <label for="email">Email:</label>
@@ -204,22 +176,17 @@ input[type="submit"]:hover {
         <input type="submit" value="Submit">
     </form>
 
-    <!-- Heading with inline CSS overriding the green h1 rule with red -->
-    <h1 class="red-heading">This is a heading</h1>
+    <h1 class="heading-red">This is a heading</h1>
 
-    <!-- Styled container box grouping a subheading and paragraph -->
     <div class="content-box">
         <h3>Sample Heading</h3>
         <p>This is a sample paragraph inside a div element.</p>
     </div>
 
-    <!-- Task 1: Button that smoothly changes color on hover -->
     <button class="transition-button">Hover me</button>
 
-    <!-- Task 2: Box that slides left and right continuously -->
     <div class="animation-box"></div>
 
-    <!-- Task 3: List with alternating row background colors -->
     <ul class="pseudo-list">
         <li>Item 1</li>
         <li>Item 2</li>
@@ -227,12 +194,16 @@ input[type="submit"]:hover {
         <li>Item 4</li>
     </ul>
 
-    <!-- Task 4: Image that starts grayscale and turns full color on hover -->
-    <img src="333.jpg" alt="The number 333 as a logo, presented on a plain background." class="filter-image" onerror="this.onerror=null;this.src='https://via.placeholder.com/150';">
+    <img id="logo-img" src="333.jpg" alt="The number 333 as a logo, presented on a plain background." class="filter-image">
 
-    <!-- Task 5: Blockquote with a decorative opening quotation mark -->
     <blockquote class="quote">
         This is a sample quote.
     </blockquote>
+    <script>
+      document.getElementById('logo-img').addEventListener('error', function handleImgError() {
+        this.onerror = null;
+        this.src = 'https://via.placeholder.com/150';
+      });
+    </script>
 </body>
 </html>
