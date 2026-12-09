@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gorilla fitness | Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Gorilla Fitness</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="calc.html">BMI &amp; Calories</a></li>
+          <li class="nav-item"><a class="nav-link" href="guides.html">Weight Loss &amp; Muscle</a></li>
+          <li class="nav-item"><a class="nav-link" href="articles.html">Researched Articles</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="bg-dark text-white text-center py-5">
+    <div class="container">
+      <h1 class="display-5 fw-bold">Make training easier with Gorilla Fitness</h1>
+      <p class="lead mb-4">Simple tools, researched training guides, Calculators in the same website</p>
+      <a href="calc.html" class="btn btn-primary btn-lg me-2">Try Calculators</a>
+      <a href="guides.html" class="btn btn-outline-light btn-lg">Training Guides</a>
+    </div>
+  </header>
+
+  <!-- Bootstrap Slideshow -->
+  <section class="container my-5">
+    <h2 class="text-center mb-4">Training</h2>
+    <div id="gymCarousel" class="carousel slide shadow rounded overflow-hidden" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#gymCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#gymCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#gymCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=80" class="d-block w-100 carousel-img" alt="Gym weights and equipment">
+          <div class="carousel-caption bg-dark bg-opacity-75 rounded p-2">
+            <h5>Progressive Overload</h5>
+            <p class="mb-0">With the help of articles, you can progress in your training effectively.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=80" class="d-block w-100 carousel-img" alt="Barbell lifting session">
+          <div class="carousel-caption bg-dark bg-opacity-75 rounded p-2">
+            <h5>Nutrition &amp; Macros</h5>
+            <p class="mb-0">Track your BMI and calorie intake for optimal results.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=1200&q=80" class="d-block w-100 carousel-img" alt="Workout training">
+          <div class="carousel-caption bg-dark bg-opacity-75 rounded p-2">
+            <h5>Evidence-Based Training</h5>
+            <p class="mb-0">Explore research breakdowns on different muscle groups.</p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#gymCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#gymCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Navigation to Internal Pages -->
+  <section class="container my-5">
+    <h2 class="text-center mb-4">Explore Sections</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 hover-card shadow-sm">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">BMI &amp; Calorie Calculators</h5>
+            <p class="card-text">Calculate your Body Mass Index and estimate your daily calorie needs based on activity level.</p>
+            <a href="calc.html" class="btn btn-primary mt-auto">Open Calculators</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 hover-card shadow-sm">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Weight Loss &amp; Muscle Build</h5>
+            <p class="card-text">Practical nutrition rules, training splits, and a quick recovery readiness check.</p>
+            <a href="guides.html" class="btn btn-primary mt-auto">View Guide</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 hover-card shadow-sm">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Muscle Research Articles</h5>
+            <p class="card-text">Read summaries of hypertrophy studies across chest, back, legs, and shoulders.</p>
+            <a href="articles.html" class="btn btn-primary mt-auto">Read Articles</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <p class="mb-0">&copy; 2026 IronBase Fitness | Created for Web Development Course</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
