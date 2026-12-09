@@ -6,8 +6,15 @@ img {
 
 /* Carousel image sizing */
 .carousel-img {
-  height: 400px;
+  height: 440px;
   object-fit: cover;
+}
+
+/* Keep carousel caption cleanly positioned inside the slide */
+.carousel-caption {
+  bottom: 2.25rem;
+  left: 12%;
+  right: 12%;
 }
 
 /* Article card image sizing */
@@ -29,6 +36,21 @@ img {
 /* Responsive adjustment for smaller phone screens */
 @media (max-width: 576px) {
   .carousel-img {
-    height: 240px;
+    height: 280px;
+  }
+
+  .carousel-caption {
+    bottom: 1.5rem;
+    left: 6%;
+    right: 6%;
+    padding: 0.5rem !important;
+  }
+
+  .carousel-caption h5 {
+    font-size: 1rem;
+  }
+
+  .carousel-caption p {
+    font-size: 0.85rem;
   }
 }
